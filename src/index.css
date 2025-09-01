@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'CoFo Sans';
+  src: url('/fonts/CoFoSans8.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'CoFo Sans', sans-serif;
+}
+
+.title {
+  font-family: 'CoFo Sans', serif;
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1;
+  margin-right: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #61dafb;
+  color: #000;
+}
